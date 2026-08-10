@@ -16,7 +16,11 @@ public async ValueTask<Guid> RunAsync(IFlowContext ctx, Unit _)
     var order = await ctx.Step(/* Place order */);
 
     // Wait for the signal that the order has been shipped
-    await ctx.WaitForSignal("wait-for-order", new SignalName("order.shipped"), new CorrelationKey(order.Id.ToString()));
+    await ctx.WaitForSignal(
+            "wait-for-order", 
+            new SignalName("order.shipped"), 
+            new CorrelationKey(order.Id.ToString())
+    );
 
     await ctx.Step(/* Notify Customer */);
 
