@@ -1,0 +1,6 @@
+- [Home](https://github.com/Spindle-Net/Spindle/wiki)
+- **Getting Started**
+  - [Spindle.Hosting](https://github.com/Spindle-Net/Spindle/wiki/Spindle.Hosting-Setup)
+  - [EF Core persistence](https://github.com/Spindle-Net/Spindle/wiki/Spindle-EF-Core-persistence)
+- **Features**
+  - [Signals](https://github.com/Spindle-Net/Spindle/wiki/Signals)
