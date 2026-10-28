@@ -4,3 +4,5 @@
   - [EF Core persistence](https://github.com/Spindle-Net/Spindle/wiki/Spindle-EF-Core-persistence)
 - **Features**
   - [Signals](https://github.com/Spindle-Net/Spindle/wiki/Signals)
+  - [Retries](https://github.com/Spindle-Net/Spindle/wiki/Retries)
+  - [Timeouts](https://github.com/Spindle-Net/Spindle/wiki/Timeouts)
